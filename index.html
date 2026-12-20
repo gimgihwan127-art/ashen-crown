@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>잿빛 왕관 설치</title>
+<meta name="claude:search" content="잿빛 왕관 게임을 내려받고 설치하는 안내 페이지. 안드로이드 APK를 받아 설치하거나 PC 브라우저에서 바로 플레이할 수 있다. 해 질 녘 폐허 도시를 배경으로 한 픽셀 아트 액션 RPG의 다운로드 페이지이자 설치 가이드.">
+<style>
+@font-face{font-family:Galmuri11;src:url(Galmuri11.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Galmuri11;font-weight:700;src:url(Galmuri11-Bold.woff2) format("woff2");font-display:swap}
+:root{color-scheme:dark;--bg:#211829;--deep:#160f1c;--band:#2d2138;--ink:#f6e9dc;--soft:#c9b6c4;--sun:#f2a56b;--ember:#e0533d;--line:#4a3858}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Galmuri11,"Malgun Gothic","Apple SD Gothic Neo",sans-serif;overflow-x:clip}
+img{max-width:100%;display:block;image-rendering:pixelated}
+a{color:var(--sun)}
+em{font-style:normal;color:var(--sun)}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1180px;margin:0 auto}
+header.band{background:linear-gradient(180deg,#6d4f86 0%,#c77a6a 62%,#f2a56b 100%);padding-bottom:0}
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(20px,4vw,48px);align-items:end}
+.brand{display:flex;gap:14px;align-items:center;margin-bottom:18px}
+.brand img{width:56px;height:56px;border:3px solid var(--deep)}
+.brand span{font-size:14px;color:var(--deep)}
+h1{font-size:clamp(40px,7vw,64px);line-height:1.05;margin:0 0 14px;color:#fff;text-shadow:4px 4px 0 var(--deep)}
+.lead{color:var(--deep);font-size:17px;margin:0 0 24px;max-width:34em}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:clamp(24px,4vw,48px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 22px;font:700 17px Galmuri11,sans-serif;text-decoration:none;border:3px solid var(--deep);box-shadow:4px 4px 0 var(--deep);cursor:pointer}
+.btn.main{background:var(--deep);color:#fff}
+.btn.alt{background:#fff;color:var(--deep)}
+.btn:hover{transform:translate(-1px,-1px);box-shadow:5px 5px 0 var(--deep)}
+.btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.meta{font-size:13px;color:var(--deep);margin:-12px 0 24px}
+.shot{border:4px solid var(--deep);border-bottom:0;background:var(--deep)}
+h2{font-size:clamp(26px,4vw,36px);line-height:1.1;margin:0 0 8px}
+.sub{color:var(--soft);margin:0 0 28px;max-width:44em}
+.steps{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;counter-reset:s}
+.steps li{background:var(--band);border:2px solid var(--line);padding:20px;counter-increment:s}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:40px;height:40px;background:var(--sun);color:var(--deep);font-weight:700;font-size:20px;margin-bottom:12px}
+.steps b{display:block;font-size:18px;margin-bottom:6px}
+.steps p{margin:0;color:var(--soft)}
+.note{margin-top:20px;padding:14px 18px;border-left:4px solid var(--ember);background:var(--deep);color:var(--soft)}
+.note b{color:var(--ink)}
+section.pc{background:var(--deep)}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--sun);font-weight:400;width:42%}
+.card{background:var(--band);border:2px solid var(--line);padding:20px}
+.card h3{margin:0 0 12px;font-size:19px}
+.code{display:inline-block;font-size:26px;letter-spacing:.25em;background:var(--deep);border:2px solid var(--sun);color:var(--sun);padding:4px 10px 4px 16px;margin:4px 0}
+footer.band{color:var(--soft);font-size:13px;padding-block:28px;border-top:2px solid var(--line)}
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr)}.shot{order:2}}
+@media(prefers-reduced-motion:reduce){.btn:hover{transform:none}}
+</style>
+</head>
+<body>
+<header class="band">
+  <div class="wrap hero">
+    <div>
+      <div class="brand"><img src="icon.png" alt="잿빛 왕관 아이콘" width="56" height="56"><span>버전 1.5.0 · 2026년 12월</span></div>
+      <h1>잿빛 왕관</h1>
+      <p class="lead">무너진 도시에서 몰려오는 괴물을 버티고, 왕관을 노리는 보스를 쓰러뜨리는 액션 RPG. 휴대폰에 설치하거나 PC 브라우저에서 바로 즐길 수 있습니다.</p>
+      <div class="cta">
+        <a class="btn main" id="apk" href="AshenCrown-1.5.0.apk" download>안드로이드 APK 받기</a>
+        <a class="btn alt" href="play/index.html" >PC 브라우저에서 하기</a>
+      </div>
+      <p class="meta">APK 10.4MB · 안드로이드 8.0 이상</p>
+    </div>
+    <img class="shot" src="menu.jpg" alt="잿빛 왕관 메인 메뉴: 해 질 녘 폐허 도시 위의 제목과 메뉴" width="844" height="390">
+  </div>
+</header>
+
+<section class="band" id="android">
+  <div class="wrap">
+    <h2>안드로이드에 설치하기</h2>
+    <p class="sub">플레이 스토어를 거치지 않는 설치 파일이라, 처음 한 번만 설치 허용을 켜 주면 됩니다.</p>
+    <ol class="steps">
+      <li><b>APK 받기</b><p>휴대폰에서 이 페이지를 열고 <em>안드로이드 APK 받기</em>를 누릅니다. 다운로드가 끝나면 알림이나 <em>내 파일 → 다운로드</em>에서 파일을 누릅니다.</p></li>
+      <li><b>설치 허용</b><p>"출처를 알 수 없는 앱" 안내가 뜨면 <em>설정</em>을 눌러, 지금 쓰는 브라우저(또는 내 파일 앱)의 <em>이 출처 허용</em>을 켭니다.</p></li>
+      <li><b>설치하고 실행</b><p>뒤로 돌아와 <em>설치</em>를 누릅니다. Play 프로텍트가 확인을 물으면 <em>무시하고 설치</em>를 고릅니다.</p></li>
+    </ol>
+    <div class="note"><b>이미 1.4.0을 깔았다면</b> 지우지 말고 그대로 설치하세요. 업데이트로 덮어쓰여 진행 기록이 남습니다.</div>
+  </div>
+</section>
+
+<section class="band pc" id="pc">
+  <div class="wrap two">
+    <div>
+      <h2>PC에서 하기</h2>
+      <p class="sub">설치 없이 크롬·엣지에서 바로 실행됩니다. 진행 기록은 그 브라우저에 저장됩니다.</p>
+      <a class="btn alt" href="play/index.html" >브라우저에서 시작</a>
+      <div class="note"><b>Windows 설치판</b>(116MB)은 용량이 커서 이 페이지에 올리지 못했습니다. 설치판이 필요하면 만든 사람에게 따로 받으세요.</div>
+    </div>
+    <div class="card">
+      <h3>조작법</h3>
+      <table>
+        <tr><th>이동 · 조준</th><td>WASD · 마우스</td></tr>
+        <tr><th>사격 · 칼</th><td>왼쪽 클릭 · 오른쪽 클릭</td></tr>
+        <tr><th>점프 · 구르기</th><td>Space · C</td></tr>
+        <tr><th>스킬 · 재장전</th><td>Shift · R</td></tr>
+        <tr><th>일시정지 · 소리</th><td>ESC · M</td></tr>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="coop">
+  <div class="wrap two">
+    <div>
+      <h2>친구와 함께하기</h2>
+      <p class="sub">최대 4명. 휴대폰끼리, 휴대폰과 PC끼리, 다른 와이파이나 LTE에서도 방 코드 하나로 모입니다.</p>
+      <ol class="steps">
+        <li><b>방 만들기</b><p>메인 메뉴 <em>함께하기</em> → <em>방 만들기</em>. 4글자 코드가 나옵니다.</p></li>
+        <li><b>코드 알려주기</b><p>친구는 <em>코드로 참가</em>를 누르고 코드를 넣습니다.</p></li>
+      </ol>
+    </div>
+    <div class="card">
+      <h3>방 코드는 이렇게 보입니다</h3>
+      <div class="code">K7QM</div>
+      <p class="sub" style="margin:12px 0 0">예시 코드입니다. 브라우저 버전에서도 방 코드로 함께할 수 있습니다. 인터넷이 없을 때는 PC판의 <em>와이파이 방</em>으로 같은 와이파이 안에서 모일 수 있습니다.</p>
+    </div>
+  </div>
+</section>
+
+<footer class="band"><div class="wrap">잿빛 왕관 1.5.0 · 새 게임에서 일반(생존)과 레이드(보스) 모드를 고를 수 있습니다.</div></footer>
+
+</body>
+</html>
